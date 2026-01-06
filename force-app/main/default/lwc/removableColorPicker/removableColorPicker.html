@@ -1,0 +1,43 @@
+<template>
+    <div class="slds-form-element slds-m-bottom_x-small">
+        <label class="slds-form-element__label">{label}</label>
+        <div class="slds-form-element__control">
+            <div class="slds-grid slds-gutters_x-small slds-grid_vertical-align-center">
+                <div class="slds-col slds-grow-none">
+                    <input 
+                        type="color" 
+                        class="slds-input slds-p-around_none"
+                        style="height: 32px; width: 50px;"
+                        value={pickerValue} 
+                        onchange={handleChange}>
+                </div>
+                <div class="slds-col slds-grow">
+                    <lightning-input 
+                        type="text" 
+                        variant="label-hidden"
+                        value={pickerValue}
+                        pattern="^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+                        onchange={handleChange}
+                        placeholder="#RRGGBB">
+                    </lightning-input>
+                </div>
+                
+                <template if:true={hasValue}>
+                    <div class="slds-col slds-grow-none">
+                        <lightning-button-icon 
+                            icon-name="utility:undo" 
+                            variant="border-filled" 
+                            alternative-text="リセット" 
+                            title="設定を解除"
+                            onclick={handleClear}>
+                        </lightning-button-icon>
+                    </div>
+                </template>
+            </div>
+            
+            <template if:false={hasValue}>
+                <div class="slds-form-element__help">未設定 (デフォルト適用)</div>
+            </template>
+        </div>
+    </div>
+</template>

@@ -1,0 +1,181 @@
+{
+    "propertySheet": {
+        "view": {
+            "definition": "lightning/accordionLayout",
+            "children": [
+                {
+                    "definition": "lightning/accordionSectionLayout",
+                    "attributes": { "label": "基本設定" },
+                    "children": [
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "colorRoot" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "colorText" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "colorBrand" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "colorBrandContrast" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "iconColorForeground" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "iconColorForegroundLight" } }
+                    ]
+                },
+                {
+                    "definition": "lightning/accordionSectionLayout",
+                    "attributes": { "label": "リスト・フロー・枠線" },
+                    "children": [
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "recListHeaderBg" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "recListRowHoverColor" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "flowSurfaceBg" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "globalBorder" } }
+                    ]
+                },
+                {
+                    "definition": "lightning/accordionSectionLayout",
+                    "attributes": { "label": "タイポグラフィ" },
+                    "children": [
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "textHead1" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "textHead2" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "textHead3" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "textHead4" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "textHead5" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "textHead6" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "textBody" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "textBodySmall" } }
+                    ]
+                },
+                {
+                    "definition": "lightning/accordionSectionLayout",
+                    "attributes": { "label": "リンク・フォーム・DD" },
+                    "children": [
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "linkText" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "linkTextHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "formLabel" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "formPlaceholder" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "formInputText" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "formInputTextFocus" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "formBg" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "formBgFocus" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "formBorder" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "formBorderFocus" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "checkBg" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "checkBgOn" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "checkBorder" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "checkBorderOn" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "dropText" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "dropBg" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "dropTextHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "dropBgHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "dropBorder" } }
+                    ]
+                },
+                {
+                    "definition": "lightning/accordionSectionLayout",
+                    "attributes": { "label": "ボタン: Primary" },
+                    "children": [
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnPriBg" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnPriBorder" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnPriText" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnPriBgHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnPriBorderHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnPriTextHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnPriBgFocus" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnPriBorderFocus" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnPriTextFocus" } }
+                    ]
+                },
+                {
+                    "definition": "lightning/accordionSectionLayout",
+                    "attributes": { "label": "ボタン: Secondary" },
+                    "children": [
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnSecBg" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnSecBorder" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnSecText" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnSecBgHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnSecBorderHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnSecTextHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnSecBgFocus" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnSecBorderFocus" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnSecTextFocus" } }
+                    ]
+                },
+                {
+                    "definition": "lightning/accordionSectionLayout",
+                    "attributes": { "label": "ボタン: Tertiary" },
+                    "children": [
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnTerBg" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnTerBorder" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnTerText" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnTerBgHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnTerBorderHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnTerTextHover" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnTerBgFocus" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnTerBorderFocus" } },
+                        { "definition": "lightning/propertyLayout", "attributes": { "property": "btnTerTextFocus" } }
+                    ]
+                }
+            ]
+        },
+        "propertyRenderers": {
+            "colorRoot": { "definition": "c/removableColorPicker" },
+            "colorText": { "definition": "c/removableColorPicker" },
+            "colorBrand": { "definition": "c/removableColorPicker" },
+            "colorBrandContrast": { "definition": "c/removableColorPicker" },
+            "iconColorForeground": { "definition": "c/removableColorPicker" },
+            "iconColorForegroundLight": { "definition": "c/removableColorPicker" },
+            "recListHeaderBg": { "definition": "c/removableColorPicker" },
+            "recListRowHoverColor": { "definition": "c/removableColorPicker" },
+            "flowSurfaceBg": { "definition": "c/removableColorPicker" },
+            "globalBorder": { "definition": "c/removableColorPicker" },
+            "textHead1": { "definition": "c/removableColorPicker" },
+            "textHead2": { "definition": "c/removableColorPicker" },
+            "textHead3": { "definition": "c/removableColorPicker" },
+            "textHead4": { "definition": "c/removableColorPicker" },
+            "textHead5": { "definition": "c/removableColorPicker" },
+            "textHead6": { "definition": "c/removableColorPicker" },
+            "textBody": { "definition": "c/removableColorPicker" },
+            "textBodySmall": { "definition": "c/removableColorPicker" },
+            "linkText": { "definition": "c/removableColorPicker" },
+            "linkTextHover": { "definition": "c/removableColorPicker" },
+            "formLabel": { "definition": "c/removableColorPicker" },
+            "formPlaceholder": { "definition": "c/removableColorPicker" },
+            "formInputText": { "definition": "c/removableColorPicker" },
+            "formInputTextFocus": { "definition": "c/removableColorPicker" },
+            "formBg": { "definition": "c/removableColorPicker" },
+            "formBgFocus": { "definition": "c/removableColorPicker" },
+            "formBorder": { "definition": "c/removableColorPicker" },
+            "formBorderFocus": { "definition": "c/removableColorPicker" },
+            "checkBg": { "definition": "c/removableColorPicker" },
+            "checkBgOn": { "definition": "c/removableColorPicker" },
+            "checkBorder": { "definition": "c/removableColorPicker" },
+            "checkBorderOn": { "definition": "c/removableColorPicker" },
+            "dropText": { "definition": "c/removableColorPicker" },
+            "dropBg": { "definition": "c/removableColorPicker" },
+            "dropTextHover": { "definition": "c/removableColorPicker" },
+            "dropBgHover": { "definition": "c/removableColorPicker" },
+            "dropBorder": { "definition": "c/removableColorPicker" },
+            "btnPriBg": { "definition": "c/removableColorPicker" },
+            "btnPriBorder": { "definition": "c/removableColorPicker" },
+            "btnPriText": { "definition": "c/removableColorPicker" },
+            "btnPriBgHover": { "definition": "c/removableColorPicker" },
+            "btnPriBorderHover": { "definition": "c/removableColorPicker" },
+            "btnPriTextHover": { "definition": "c/removableColorPicker" },
+            "btnPriBgFocus": { "definition": "c/removableColorPicker" },
+            "btnPriBorderFocus": { "definition": "c/removableColorPicker" },
+            "btnPriTextFocus": { "definition": "c/removableColorPicker" },
+            "btnSecBg": { "definition": "c/removableColorPicker" },
+            "btnSecBorder": { "definition": "c/removableColorPicker" },
+            "btnSecText": { "definition": "c/removableColorPicker" },
+            "btnSecBgHover": { "definition": "c/removableColorPicker" },
+            "btnSecBorderHover": { "definition": "c/removableColorPicker" },
+            "btnSecTextHover": { "definition": "c/removableColorPicker" },
+            "btnSecBgFocus": { "definition": "c/removableColorPicker" },
+            "btnSecBorderFocus": { "definition": "c/removableColorPicker" },
+            "btnSecTextFocus": { "definition": "c/removableColorPicker" },
+            "btnTerBg": { "definition": "c/removableColorPicker" },
+            "btnTerBorder": { "definition": "c/removableColorPicker" },
+            "btnTerText": { "definition": "c/removableColorPicker" },
+            "btnTerBgHover": { "definition": "c/removableColorPicker" },
+            "btnTerBorderHover": { "definition": "c/removableColorPicker" },
+            "btnTerTextHover": { "definition": "c/removableColorPicker" },
+            "btnTerBgFocus": { "definition": "c/removableColorPicker" },
+            "btnTerBorderFocus": { "definition": "c/removableColorPicker" },
+            "btnTerTextFocus": { "definition": "c/removableColorPicker" }
+        }
+    }
+}
