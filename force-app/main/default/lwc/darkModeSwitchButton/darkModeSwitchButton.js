@@ -226,6 +226,17 @@ export default class DarkModeSwitchButton extends LightningElement {
                     background-color: var(--dxp-g-root) !important;
                 }
                 body { min-height: 100vh !important; }
+
+                /* LWR Section/Column Palette Overrides */
+                community_layout-section.comm-section-container,
+                community_layout-column {
+                    background-color: var(--dxp-g-root) !important;
+                    color: var(--dxp-g-root-contrast) !important;
+                    --dxp-g-root: ${s.colorRoot} !important;
+                    --dxp-g-root-contrast: ${s.colorText} !important;
+                    --dxp-g-brand: ${s.colorBrand} !important;
+                    --dxp-g-brand-contrast: ${s.colorBrandContrast} !important;
+                }
             `);
         }
 
